@@ -1,0 +1,16 @@
+server:
+  port: 8100
+
+commit_number: 1
+
+# bottleneck: to 15 mil to 110 mil
+cpu: 15_000_000
+
+# bottleneck: 100k to 1 mil
+memory: 100_000
+
+# bottleneck: [1 .. 10]
+disk: 1
+
+# bottleneck: [150 .. 600]
+network: 150

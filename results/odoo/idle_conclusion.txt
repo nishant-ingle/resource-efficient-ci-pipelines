@@ -1,0 +1,8 @@
+We measured the resource consumption of Odoo when idle for 5, 10 and 20 mins.
+While the memory consumption was constant around 2MB and disk write was negligible,
+the CPU time and disk read was increasing linearly with time.
+This resource consumption while idle might be because of scheduled jobs, garbage collection and other factors.
+In our case no logs were displayed hence logging can't be a contributing factor.
+Nevertheless, it increases the complexity of measuring resource consumption when odoo is under load
+as we can't determine what part of the measurement is due to odoo being idle and what is because of the requested task.
+
